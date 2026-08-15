@@ -1,0 +1,6 @@
+{
+  "name": "AI Data Analyst",
+  "description": "An interactive AI-powered data analysis chatbot to upload CSV/Excel files, ask natural language questions, generate charts, profile datasets, clean data, and receive automated insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
